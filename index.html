@@ -1763,7 +1763,7 @@ function bajarEditados(){const out={}; Object.keys(TX).forEach(m=&gt;{const t=te
   a.download=&quot;informes_textos_editados.json&quot;; document.body.appendChild(a); a.click(); a.remove();}
 // la lista arranca con los informes ya revisados (&quot;revisado&quot; en informes_textos.json), después los aplicados sin revisar y al final el resto
 // arriba de todo, los más importantes o polémicos (pedido 17/12/2026); abajo el resto, armados primero
-const POLEM=[&quot;La Matanza&quot;,&quot;La Plata&quot;,&quot;Lomas de Zamora&quot;,&quot;Quilmes&quot;,&quot;Avellaneda&quot;,&quot;Lanús&quot;,&quot;José C. Paz&quot;,&quot;Ezeiza&quot;,&quot;Hurlingham&quot;];
+const POLEM=[&quot;La Matanza&quot;,&quot;La Plata&quot;,&quot;Lomas de Zamora&quot;,&quot;Quilmes&quot;,&quot;Avellaneda&quot;,&quot;Lanús&quot;,&quot;José C. Paz&quot;,&quot;Ezeiza&quot;,&quot;Hurlingham&quot;,&quot;General San Martín&quot;,&quot;Morón&quot;,&quot;Merlo&quot;,&quot;Moreno&quot;];
 const GRUPOS=(()=&gt;{const pol=POLEM.map(m=&gt;ORDEN.find(d=&gt;d.m===m)).filter(Boolean), resto=ORDEN.filter(d=&gt;!POLEM.includes(d.m)),
     hechos=resto.filter(d=&gt;TX[d.m]&amp;&amp;TX[d.m].pasos_n), res=resto.filter(d=&gt;!(TX[d.m]&amp;&amp;TX[d.m].pasos_n));
   return [[&quot;Más importantes o polémicos&quot;,pol],[&quot;Armados&quot;,hechos],[&quot;Resto&quot;,res]].filter(g=&gt;g[1].length);})();
